@@ -1,0 +1,9 @@
+# SHA256 checksums for deployment MSIs
+# Place your MSI files in this directory and record their checksums below.
+# Format: <sha256hash>  <filename>
+#
+# Example:
+# 635abe212f916184ca0b6934472fd8e913a33c1969111b8dce355fa7e2f8c69e  defenderplugin-x64-1.25.825.2.msi
+# 1ddee378080ce727023d58ff594b692b7174c85fc2e097a0a250b6347483cbd  podman-installer-windows-amd64-5.8.1.msi
+#
+# Generate with: Get-FileHash <file> -Algorithm SHA256 | Select-Object Hash,Path
